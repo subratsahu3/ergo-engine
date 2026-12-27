@@ -1,5 +1,10 @@
 # ERGO-ENGINE v3.5 3D
 
+[![Verify ERGO-ENGINE](https://github.com/subratsahu3/ergo-engine/actions/workflows/verify.yml/badge.svg)](https://github.com/subratsahu3/ergo-engine/actions/workflows/verify.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-f59e0b?logo=github)](https://subratsahu3.github.io/ergo-engine/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-34d399.svg)](LICENSE)
+![Tech](https://img.shields.io/badge/Stack-WebGL%20GLSL%20%7C%203D%20GR%20%7C%20Python-a78bfa)
+
 **GPU Ray-Marched Kerr Black Hole, Penrose Energy Harvester & Interactive 3D GR Graphs**
 
 **Live Site:** https://subratsahu3.github.io/ergo-engine/
