@@ -1,0 +1,25 @@
+name: Verify ERGO-ENGINE
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify Kerr metric and Penrose extraction table
+        run: python simulate_kerr.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validate 3D WebGL simulator JavaScript syntax
+        run: |
+          python -c "import re; s=open('index.html',encoding='utf-8').read(); m=re.search(r'<script>([\s\S]*)</script>',s); open('/tmp/check.js','w',encoding='utf-8').write(m.group(1))"
+          node --check /tmp/check.js
