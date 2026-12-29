@@ -19,7 +19,7 @@ jobs:
           python-version: "3.12"
       - name: Verify Kerr metric and Penrose extraction table
         run: python simulate_kerr.py
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "20"
       - name: Validate 3D WebGL simulator JavaScript syntax
